@@ -1,7 +1,7 @@
 import "./App.css";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Dashboard from "./pages/Dashboard/Dashboard";
-import Layout from "./components/Layouts/Layout.js";
+import Layout from "./components/Layouts/Layout";
 import Calender from "./pages/Calender/Calender";
 import Boards from "./pages/Board/Boards";
 import DataGrid from "./pages/DataGrid/DataGrid";
